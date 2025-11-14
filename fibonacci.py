@@ -7,7 +7,8 @@ def fibonacci(n):
     
     total = 0
 
-    for i in range(2,n+1):
+    for __ in range(2,n+1):
+        # used __ because it doesn't need to be accessed
         total = sum(fib_list)
         fib_list[0] = fib_list[1]
         fib_list[1]= total
